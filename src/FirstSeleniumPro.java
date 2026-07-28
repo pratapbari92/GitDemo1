@@ -11,6 +11,9 @@ public class FirstSeleniumPro {
 		WebDriver driver = new ChromeDriver();
 		
 		driver.get("https://www.google.com/");
+		
+		System.out.println("PostJira2");
+		System.out.println("PostJira3");
 
 	}
 

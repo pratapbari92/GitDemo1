@@ -21,6 +21,9 @@ public class FirstSeleniumPro {
 		System.out.println("PostJira5");
 		System.out.println("PostJira6");
 		System.out.println("PostJira7");
+		System.out.println("1st line Newly added in develop");
+		System.out.println("2nd line Newly added in develop");
+		
 		
 		
 
